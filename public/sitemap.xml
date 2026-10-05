@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://charchaand.in/</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://charchaand.in/logo.jpg</image:loc>
+      <image:title>Char Chaand Official Emblem</image:title>
+      <image:caption>Char Chaand Luxury Indian Fashion, Jewellery, Bags and Couture</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Atelier Storytelling Experiences -->
+  <url>
+    <loc>https://charchaand.in/#creation</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://charchaand.in/craft/craft1.jpg</image:loc>
+      <image:title>Char Chaand Handcrafted Embroidery Atelier</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://charchaand.in/#necklace</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://charchaand.in/posters/necklace_poster.jpg</image:loc>
+      <image:title>Char Chaand High Jewellery Royal Emerald Atelier</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://charchaand.in/#final</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Verified Category Collections -->
+  <url>
+    <loc>https://charchaand.in/collections/jewellery</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://charchaand.in/collections/traditional-suits</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://charchaand.in/collections/indo-western</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://charchaand.in/collections/mens-formal</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://charchaand.in/collections/womens-formal</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://charchaand.in/collections/perfumes</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://charchaand.in/collections/bags</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://charchaand.in/collections/industrialism</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>

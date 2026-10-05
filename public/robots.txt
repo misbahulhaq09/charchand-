@@ -1,0 +1,27 @@
+# ==============================================================================
+# Char Chaand Robots Directive (https://charchaand.in)
+# Luxury Indian Fashion, Jewellery, Bags & Couture
+# ==============================================================================
+
+User-agent: *
+Allow: /
+Allow: /style.css
+Allow: /main.js
+Allow: /seo.js
+Allow: /posters/
+Allow: /craft/
+Allow: /videos/
+Allow: /logo.jpg
+Allow: /logo.webp
+Allow: /favicon*
+Allow: /apple-touch-icon*
+Allow: /site.webmanifest
+
+# Disallow private API endpoints & tracking parameter query strings
+Disallow: /api/
+Disallow: /*?*utm_*
+Disallow: /*?*fbclid=*
+Disallow: /*?*gclid=*
+
+# Sitemap
+Sitemap: https://charchaand.in/sitemap.xml

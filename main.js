@@ -1,6 +1,24 @@
 import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import {
+  initDynamicSEO,
+  generateSEO,
+  generateProductSchema,
+  generateBreadcrumbSchema,
+  generateOrganizationSchema,
+  generateWebsiteSchema,
+  generateCollectionSchema,
+  applyDynamicSEO,
+  registerProduct,
+  updateProduct,
+  removeProduct,
+  registerCategory,
+  updateCategory,
+  SITE_CONFIG,
+  CATEGORIES_CONFIG,
+  PRODUCTS_CONFIG
+} from './seo.js';
 
 // Register GSAP ScrollTrigger
 gsap.registerPlugin(ScrollTrigger);
@@ -46,6 +64,25 @@ const VIDEOS_CONFIG = [
    INITIALIZATION & ENTRY POINT
    ========================================================================== */
 function init() {
+  initDynamicSEO();
+  window.CharChaandSEO = {
+    generateSEO,
+    generateProductSchema,
+    generateBreadcrumbSchema,
+    generateOrganizationSchema,
+    generateWebsiteSchema,
+    generateCollectionSchema,
+    applyDynamicSEO,
+    registerProduct,
+    updateProduct,
+    removeProduct,
+    registerCategory,
+    updateCategory,
+    SITE_CONFIG,
+    CATEGORIES_CONFIG,
+    PRODUCTS_CONFIG
+  };
+
   setupShopNowButtons();
   initLenisSmoothScroll();
   initHeroVideo();
